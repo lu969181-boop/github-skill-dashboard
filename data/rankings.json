@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:03:04.223Z",
+  "generatedAt": "2026-12-20T04:53:46.016Z",
   "periods": [
     {
       "id": "daily",
@@ -89,9 +89,9 @@
           "ops"
         ],
         "language": "JavaScript",
-        "stars": 67114,
-        "periodStars": 173,
-        "updatedAt": "2026-12-19",
+        "stars": 67290,
+        "periodStars": 176,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -125,9 +125,9 @@
           "ai"
         ],
         "language": "Python",
-        "stars": 148521,
-        "periodStars": 129,
-        "updatedAt": "2026-12-19",
+        "stars": 148601,
+        "periodStars": 80,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agents",
           "llms",
@@ -137,211 +137,6 @@
       },
       {
         "rank": 3,
-        "fullName": "langgenius/dify",
-        "url": "https://github.com/langgenius/dify",
-        "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai",
-          "developer",
-          "design",
-          "ops"
-        ],
-        "language": "Python",
-        "stars": 163312,
-        "periodStars": 52,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agent",
-          "agentic-ai",
-          "agentic-framework",
-          "agentic-workflow",
-          "ai",
-          "automation",
-          "claude",
-          "deepseek",
-          "genai",
-          "gpt",
-          "llm",
-          "low-code",
-          "mcp",
-          "nextjs",
-          "no-code",
-          "openai",
-          "python",
-          "skills",
-          "workflow"
-        ]
-      },
-      {
-        "rank": 4,
-        "fullName": "datawhalechina/hello-agents",
-        "url": "https://github.com/datawhalechina/hello-agents",
-        "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai"
-        ],
-        "language": "Python",
-        "stars": 90200,
-        "periodStars": 48,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agent",
-          "llm",
-          "rag",
-          "tutorial"
-        ]
-      },
-      {
-        "rank": 5,
-        "fullName": "langfuse/langfuse",
-        "url": "https://github.com/langfuse/langfuse",
-        "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai",
-          "local-life",
-          "pr",
-          "design",
-          "ops"
-        ],
-        "language": "TypeScript",
-        "stars": 38809,
-        "periodStars": 33,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "ai-gateway",
-          "analytics",
-          "evaluation",
-          "gateway",
-          "langchain",
-          "large-language-models",
-          "llama-index",
-          "llm",
-          "llm-evaluation",
-          "llm-gateway",
-          "llm-observability",
-          "llmops",
-          "monitoring",
-          "observability",
-          "open-source",
-          "openai",
-          "playground",
-          "prompt-engineering",
-          "prompt-management",
-          "self-hosted"
-        ]
-      },
-      {
-        "rank": 6,
-        "fullName": "LibreChat-AI/LibreChat",
-        "url": "https://github.com/LibreChat-AI/LibreChat",
-        "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai",
-          "developer",
-          "design"
-        ],
-        "language": "TypeScript",
-        "stars": 48366,
-        "periodStars": 27,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agentic-ai",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "artificial-intelligence",
-          "claude",
-          "deepseek",
-          "gemini",
-          "generative-ai",
-          "librechat",
-          "llm",
-          "llm-ui",
-          "mcp",
-          "mcp-client",
-          "multi-agent",
-          "ollama",
-          "openai",
-          "rag",
-          "self-hosted",
-          "skills"
-        ]
-      },
-      {
-        "rank": 7,
-        "fullName": "imputnet/cobalt",
-        "url": "https://github.com/imputnet/cobalt",
-        "description": "best way to save what you love",
-        "businessSummary": "适合社媒平台内容生产、账号运营、发布管理、数据分析或趋势追踪。",
-        "categoryIds": [
-          "social",
-          "design"
-        ],
-        "language": "Svelte",
-        "stars": 48048,
-        "periodStars": 20,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "collaboration",
-          "downloader",
-          "instagram",
-          "javascript",
-          "music",
-          "reddit",
-          "social-media",
-          "soundcloud",
-          "svelte",
-          "tiktok",
-          "twitter",
-          "typescript",
-          "video",
-          "vimeo",
-          "vk",
-          "webapp",
-          "youtube",
-          "youtube-downloader"
-        ]
-      },
-      {
-        "rank": 8,
-        "fullName": "Arize-ai/phoenix",
-        "url": "https://github.com/Arize-ai/phoenix",
-        "description": "AI Observability & Evaluation",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai",
-          "pr",
-          "ops"
-        ],
-        "language": "Python",
-        "stars": 12727,
-        "periodStars": 19,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agents",
-          "ai-monitoring",
-          "ai-observability",
-          "aiengineering",
-          "anthropic",
-          "datasets",
-          "evals",
-          "langchain",
-          "llamaindex",
-          "llm-eval",
-          "llm-evaluation",
-          "llmops",
-          "llms",
-          "openai",
-          "prompt-engineering",
-          "smolagents"
-        ]
-      },
-      {
-        "rank": 9,
         "fullName": "mjmirza/app-store-compliance",
         "url": "https://github.com/mjmirza/app-store-compliance",
         "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
@@ -353,9 +148,9 @@
           "design"
         ],
         "language": "Shell",
-        "stars": 12042,
-        "periodStars": 16,
-        "updatedAt": "2026-12-19",
+        "stars": 12104,
+        "periodStars": 62,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "ai-agents",
@@ -380,7 +175,180 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 4,
+        "fullName": "langgenius/dify",
+        "url": "https://github.com/langgenius/dify",
+        "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "developer",
+          "design",
+          "ops"
+        ],
+        "language": "Python",
+        "stars": 163362,
+        "periodStars": 50,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agent",
+          "agentic-ai",
+          "agentic-framework",
+          "agentic-workflow",
+          "ai",
+          "automation",
+          "claude",
+          "deepseek",
+          "genai",
+          "gpt",
+          "llm",
+          "low-code",
+          "mcp",
+          "nextjs",
+          "no-code",
+          "openai",
+          "python",
+          "skills",
+          "workflow"
+        ]
+      },
+      {
+        "rank": 5,
+        "fullName": "langchain-ai/langchain",
+        "url": "https://github.com/langchain-ai/langchain",
+        "description": "The agent engineering platform.",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "developer"
+        ],
+        "language": "Python",
+        "stars": 150973,
+        "periodStars": 39,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "deepagents",
+          "enterprise",
+          "framework",
+          "gemini",
+          "generative-ai",
+          "langchain",
+          "langgraph",
+          "llm",
+          "multiagent",
+          "open-source",
+          "openai",
+          "pydantic",
+          "python",
+          "rag",
+          "typescript"
+        ]
+      },
+      {
+        "rank": 6,
+        "fullName": "datawhalechina/hello-agents",
+        "url": "https://github.com/datawhalechina/hello-agents",
+        "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai"
+        ],
+        "language": "Python",
+        "stars": 90237,
+        "periodStars": 37,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agent",
+          "llm",
+          "rag",
+          "tutorial"
+        ]
+      },
+      {
+        "rank": 7,
+        "fullName": "langfuse/langfuse",
+        "url": "https://github.com/langfuse/langfuse",
+        "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "local-life",
+          "pr",
+          "design",
+          "ops"
+        ],
+        "language": "TypeScript",
+        "stars": 38841,
+        "periodStars": 32,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "ai-gateway",
+          "analytics",
+          "evaluation",
+          "gateway",
+          "langchain",
+          "large-language-models",
+          "llama-index",
+          "llm",
+          "llm-evaluation",
+          "llm-gateway",
+          "llm-observability",
+          "llmops",
+          "monitoring",
+          "observability",
+          "open-source",
+          "openai",
+          "playground",
+          "prompt-engineering",
+          "prompt-management",
+          "self-hosted"
+        ]
+      },
+      {
+        "rank": 8,
+        "fullName": "LibreChat-AI/LibreChat",
+        "url": "https://github.com/LibreChat-AI/LibreChat",
+        "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "developer",
+          "design"
+        ],
+        "language": "TypeScript",
+        "stars": 48395,
+        "periodStars": 29,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agentic-ai",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "artificial-intelligence",
+          "claude",
+          "deepseek",
+          "gemini",
+          "generative-ai",
+          "librechat",
+          "llm",
+          "llm-ui",
+          "mcp",
+          "mcp-client",
+          "multi-agent",
+          "ollama",
+          "openai",
+          "rag",
+          "self-hosted",
+          "skills"
+        ]
+      },
+      {
+        "rank": 9,
         "fullName": "Evil0ctal/Douyin_TikTok_Download_API",
         "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
         "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
@@ -392,9 +360,9 @@
           "design"
         ],
         "language": "Python",
-        "stars": 21979,
-        "periodStars": 14,
-        "updatedAt": "2026-12-19",
+        "stars": 21999,
+        "periodStars": 20,
+        "updatedAt": "2026-12-20",
         "topics": [
           "crawler",
           "data-collection",
@@ -418,7 +386,150 @@
         ]
       },
       {
+        "rank": 10,
+        "fullName": "imputnet/cobalt",
+        "url": "https://github.com/imputnet/cobalt",
+        "description": "best way to save what you love",
+        "businessSummary": "适合社媒平台内容生产、账号运营、发布管理、数据分析或趋势追踪。",
+        "categoryIds": [
+          "social",
+          "design"
+        ],
+        "language": "Svelte",
+        "stars": 48067,
+        "periodStars": 19,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "collaboration",
+          "downloader",
+          "instagram",
+          "javascript",
+          "music",
+          "reddit",
+          "social-media",
+          "soundcloud",
+          "svelte",
+          "tiktok",
+          "twitter",
+          "typescript",
+          "video",
+          "vimeo",
+          "vk",
+          "webapp",
+          "youtube",
+          "youtube-downloader"
+        ]
+      },
+      {
         "rank": 11,
+        "fullName": "deepset-ai/haystack",
+        "url": "https://github.com/deepset-ai/haystack",
+        "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "developer",
+          "design",
+          "ops"
+        ],
+        "language": "Python",
+        "stars": 27281,
+        "periodStars": 12,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agent-framework",
+          "agentic-ai",
+          "agentic-rag",
+          "agents",
+          "ai",
+          "ai-agents",
+          "context-engineering",
+          "framework",
+          "genai",
+          "generative-ai",
+          "information-retrieval",
+          "large-language-models",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "orchestration",
+          "python",
+          "rag",
+          "retrieval-augmented-generation",
+          "semantic-search"
+        ]
+      },
+      {
+        "rank": 12,
+        "fullName": "invoke-ai/InvokeAI",
+        "url": "https://github.com/invoke-ai/InvokeAI",
+        "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
+        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
+        "categoryIds": [
+          "design",
+          "ai",
+          "developer",
+          "marketing"
+        ],
+        "language": "TypeScript",
+        "stars": 29392,
+        "periodStars": 10,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "ai-art",
+          "artificial-intelligence",
+          "generative-art",
+          "image-generation",
+          "img2img",
+          "inpainting",
+          "latent-diffusion",
+          "linux",
+          "macos",
+          "outpainting",
+          "stable-diffusion",
+          "txt2img",
+          "windows"
+        ]
+      },
+      {
+        "rank": 13,
+        "fullName": "repowise-dev/repowise",
+        "url": "https://github.com/repowise-dev/repowise",
+        "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+        "businessSummary": "适合程序员提升开发、测试、部署、代码质量或工程协作效率。",
+        "categoryIds": [
+          "developer",
+          "ai"
+        ],
+        "language": "Python",
+        "stars": 8649,
+        "periodStars": 10,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "agentic-coding",
+          "claude-code",
+          "code-complexity",
+          "code-health",
+          "code-intelligence",
+          "code-quality",
+          "code-review",
+          "coding-agents",
+          "context-engineering",
+          "cursor",
+          "dead-code",
+          "documentation",
+          "git-analytics",
+          "mcp",
+          "mcp-server",
+          "profiling",
+          "refactoring",
+          "sentry",
+          "static-analysis",
+          "technical-debt"
+        ]
+      },
+      {
+        "rank": 14,
         "fullName": "tirth8205/code-review-graph",
         "url": "https://github.com/tirth8205/code-review-graph",
         "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
@@ -430,9 +541,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 33214,
-        "periodStars": 12,
-        "updatedAt": "2026-12-19",
+        "stars": 33223,
+        "periodStars": 9,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-coding",
           "claude",
@@ -449,7 +560,128 @@
         ]
       },
       {
-        "rank": 12,
+        "rank": 15,
+        "fullName": "mui/base-ui",
+        "url": "https://github.com/mui/base-ui",
+        "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
+        "categoryIds": [
+          "design",
+          "ai"
+        ],
+        "language": "TypeScript",
+        "stars": 11690,
+        "periodStars": 9,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "accessibility",
+          "base-ui",
+          "components",
+          "design-system",
+          "react",
+          "react-components",
+          "ui",
+          "wai-aria"
+        ]
+      },
+      {
+        "rank": 16,
+        "fullName": "radix-ui/primitives",
+        "url": "https://github.com/radix-ui/primitives",
+        "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
+        "categoryIds": [
+          "design"
+        ],
+        "language": "TypeScript",
+        "stars": 19842,
+        "periodStars": 8,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "accessibility",
+          "colors",
+          "component-library",
+          "design-systems",
+          "radix-ui",
+          "react",
+          "ui",
+          "ui-components",
+          "ui-kit"
+        ]
+      },
+      {
+        "rank": 17,
+        "fullName": "Arize-ai/phoenix",
+        "url": "https://github.com/Arize-ai/phoenix",
+        "description": "AI Observability & Evaluation",
+        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "categoryIds": [
+          "ai",
+          "pr",
+          "ops"
+        ],
+        "language": "Python",
+        "stars": 12735,
+        "periodStars": 8,
+        "updatedAt": "2026-12-19",
+        "topics": [
+          "agents",
+          "ai-monitoring",
+          "ai-observability",
+          "aiengineering",
+          "anthropic",
+          "datasets",
+          "evals",
+          "langchain",
+          "llamaindex",
+          "llm-eval",
+          "llm-evaluation",
+          "llmops",
+          "llms",
+          "openai",
+          "prompt-engineering",
+          "smolagents"
+        ]
+      },
+      {
+        "rank": 18,
+        "fullName": "qeeqbox/social-analyzer",
+        "url": "https://github.com/qeeqbox/social-analyzer",
+        "description": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites",
+        "businessSummary": "适合社媒平台内容生产、账号运营、发布管理、数据分析或趋势追踪。",
+        "categoryIds": [
+          "social",
+          "developer",
+          "pr"
+        ],
+        "language": "JavaScript",
+        "stars": 24727,
+        "periodStars": 7,
+        "updatedAt": "2026-12-20",
+        "topics": [
+          "analysis",
+          "analyzer",
+          "cli",
+          "information-gathering",
+          "javascript",
+          "nodejs",
+          "nodejs-cli",
+          "osint",
+          "pentest",
+          "pentesting",
+          "person-profile",
+          "profile",
+          "python",
+          "reconnaissance",
+          "security-tools",
+          "social-analyzer",
+          "social-media",
+          "sosint",
+          "username"
+        ]
+      },
+      {
+        "rank": 19,
         "fullName": "mlflow/mlflow",
         "url": "https://github.com/mlflow/mlflow",
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
@@ -460,9 +692,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 29294,
-        "periodStars": 12,
-        "updatedAt": "2026-12-19",
+        "stars": 29299,
+        "periodStars": 5,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agentops",
           "agents",
@@ -487,32 +719,44 @@
         ]
       },
       {
-        "rank": 13,
-        "fullName": "mui/base-ui",
-        "url": "https://github.com/mui/base-ui",
-        "description": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
-        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
+        "rank": 20,
+        "fullName": "google/mantis",
+        "url": "https://github.com/google/mantis",
+        "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
+        "businessSummary": "适合程序员提升开发、测试、部署、代码质量或工程协作效率。",
         "categoryIds": [
-          "design",
+          "developer",
           "ai"
         ],
-        "language": "TypeScript",
-        "stars": 11681,
-        "periodStars": 8,
+        "language": "Python",
+        "stars": 3009,
+        "periodStars": 5,
         "updatedAt": "2026-12-19",
         "topics": [
-          "accessibility",
-          "base-ui",
-          "components",
-          "design-system",
-          "react",
-          "react-components",
-          "ui",
-          "wai-aria"
+          "adk",
+          "adk-python",
+          "ai-agents",
+          "antigravity",
+          "antigravity-cli",
+          "application-security",
+          "application-security-tools",
+          "code-review",
+          "devsecops",
+          "gemini-api",
+          "gemini-cli",
+          "hardware-security",
+          "llm",
+          "multi-agent-systems",
+          "prompt-engineering",
+          "sast",
+          "security",
+          "static-analysis",
+          "threat-modeling",
+          "vulnerability-detection"
         ]
       },
       {
-        "rank": 14,
+        "rank": 21,
         "fullName": "intuitem/ciso-assistant-community",
         "url": "https://github.com/intuitem/ciso-assistant-community",
         "description": "CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance & Audit, TPRM, BIA, Privacy, and Reporting. It supports 200+ global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA, GDPR, HIPAA, CMMC, and more.",
@@ -526,8 +770,8 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 4788,
-        "periodStars": 8,
+        "stars": 4791,
+        "periodStars": 3,
         "updatedAt": "2026-12-19",
         "topics": [
           "audit",
@@ -553,115 +797,47 @@
         ]
       },
       {
-        "rank": 15,
-        "fullName": "langchain-ai/langchain",
-        "url": "https://github.com/langchain-ai/langchain",
-        "description": "The agent engineering platform.",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
+        "rank": 22,
+        "fullName": "indranilbanerjee/digital-marketing-pro",
+        "url": "https://github.com/indranilbanerjee/digital-marketing-pro",
+        "description": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, human approval, and verifiable outputs. Best for Brands, Agencies and one person campanies.",
+        "businessSummary": "适合营销市场团队做增长、投放、CRM、SEO、活动复盘或用户分析。",
         "categoryIds": [
-          "ai",
-          "developer"
-        ],
-        "language": "Python",
-        "stars": 150934,
-        "periodStars": 7,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agents",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "chatgpt",
-          "deepagents",
-          "enterprise",
-          "framework",
-          "gemini",
-          "generative-ai",
-          "langchain",
-          "langgraph",
-          "llm",
-          "multiagent",
-          "open-source",
-          "openai",
-          "pydantic",
-          "python",
-          "rag",
-          "typescript"
-        ]
-      },
-      {
-        "rank": 16,
-        "fullName": "invoke-ai/InvokeAI",
-        "url": "https://github.com/invoke-ai/InvokeAI",
-        "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
-        "categoryIds": [
-          "design",
+          "marketing",
           "ai",
           "developer",
-          "marketing"
-        ],
-        "language": "TypeScript",
-        "stars": 29382,
-        "periodStars": 7,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "ai-art",
-          "artificial-intelligence",
-          "generative-art",
-          "image-generation",
-          "img2img",
-          "inpainting",
-          "latent-diffusion",
-          "linux",
-          "macos",
-          "outpainting",
-          "stable-diffusion",
-          "txt2img",
-          "windows"
-        ]
-      },
-      {
-        "rank": 17,
-        "fullName": "deepset-ai/haystack",
-        "url": "https://github.com/deepset-ai/haystack",
-        "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
-        "businessSummary": "适合构建 AI 应用、模型工作流、RAG、Agent 或 LLM 评测监控。",
-        "categoryIds": [
-          "ai",
-          "developer",
-          "design",
+          "pr",
           "ops"
         ],
         "language": "Python",
-        "stars": 27269,
-        "periodStars": 7,
-        "updatedAt": "2026-12-19",
+        "stars": 1041,
+        "periodStars": 3,
+        "updatedAt": "2026-12-20",
         "topics": [
-          "agent-framework",
-          "agentic-ai",
-          "agentic-rag",
-          "agents",
-          "ai",
-          "ai-agents",
-          "context-engineering",
-          "framework",
-          "genai",
-          "generative-ai",
-          "information-retrieval",
-          "large-language-models",
-          "llm",
-          "mcp",
-          "multi-agent",
-          "orchestration",
-          "python",
-          "rag",
-          "retrieval-augmented-generation",
-          "semantic-search"
+          "aeo",
+          "agent-skills",
+          "ai-marketing",
+          "claude-code",
+          "claude-plugin",
+          "claude-skills",
+          "content-marketing",
+          "cursor-plugin",
+          "digital-marketing",
+          "digital-marketing-agency",
+          "eu-ai-act",
+          "geo",
+          "hermes-plugin",
+          "marketing",
+          "marketing-agency",
+          "marketing-automation",
+          "marketing-strategy",
+          "openai-codex",
+          "openclaw-plugin",
+          "seo"
         ]
       },
       {
-        "rank": 18,
+        "rank": 23,
         "fullName": "reviewdog/reviewdog",
         "url": "https://github.com/reviewdog/reviewdog",
         "description": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
@@ -670,9 +846,9 @@
           "developer"
         ],
         "language": "Go",
-        "stars": 9811,
-        "periodStars": 4,
-        "updatedAt": "2026-12-18",
+        "stars": 9813,
+        "periodStars": 2,
+        "updatedAt": "2026-12-20",
         "topics": [
           "bitbucket",
           "ci",
@@ -690,163 +866,25 @@
         ]
       },
       {
-        "rank": 19,
-        "fullName": "gege-circle/.github",
-        "url": "https://github.com/gege-circle/.github",
-        "description": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here. 缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识别比赛 996icu 预测结果导出 赖伟林刺杀小说家 购物商场 英语词汇量小程序 联级选择器Bitcoin区块链 技术面",
-        "businessSummary": "适合程序员提升开发、测试、部署、代码质量或工程协作效率。",
-        "categoryIds": [
-          "developer",
-          "social"
-        ],
-        "language": "Unknown",
-        "stars": 2167,
-        "periodStars": 4,
-        "updatedAt": "2026-12-18",
-        "topics": [
-          "a-soul",
-          "acfun",
-          "bilibili",
-          "china",
-          "gege-circle",
-          "message-board",
-          "vtuber",
-          "vup"
-        ]
-      },
-      {
-        "rank": 20,
-        "fullName": "radix-ui/primitives",
-        "url": "https://github.com/radix-ui/primitives",
-        "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
-        "businessSummary": "适合设计创意团队做 UI、视觉、视频、图片、3D 或动效生产。",
-        "categoryIds": [
-          "design"
-        ],
-        "language": "TypeScript",
-        "stars": 19834,
-        "periodStars": 3,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "accessibility",
-          "colors",
-          "component-library",
-          "design-systems",
-          "radix-ui",
-          "react",
-          "ui",
-          "ui-components",
-          "ui-kit"
-        ]
-      },
-      {
-        "rank": 21,
-        "fullName": "repowise-dev/repowise",
-        "url": "https://github.com/repowise-dev/repowise",
-        "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-        "businessSummary": "适合程序员提升开发、测试、部署、代码质量或工程协作效率。",
-        "categoryIds": [
-          "developer",
-          "ai"
-        ],
-        "language": "Python",
-        "stars": 8639,
-        "periodStars": 2,
-        "updatedAt": "2026-12-18",
-        "topics": [
-          "agentic-coding",
-          "claude-code",
-          "code-complexity",
-          "code-health",
-          "code-intelligence",
-          "code-quality",
-          "code-review",
-          "coding-agents",
-          "context-engineering",
-          "cursor",
-          "dead-code",
-          "documentation",
-          "git-analytics",
-          "mcp",
-          "mcp-server",
-          "profiling",
-          "refactoring",
-          "sentry",
-          "static-analysis",
-          "technical-debt"
-        ]
-      },
-      {
-        "rank": 22,
-        "fullName": "zubair-trabzada/ai-legal-claude",
-        "url": "https://github.com/zubair-trabzada/ai-legal-claude",
-        "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
-        "businessSummary": "适合法务合规场景里的合同分析、隐私合规、审计和风险管理。",
-        "categoryIds": [
-          "legal",
-          "ai",
-          "developer"
-        ],
-        "language": "Python",
-        "stars": 1920,
-        "periodStars": 2,
-        "updatedAt": "2026-12-19",
-        "topics": []
-      },
-      {
-        "rank": 23,
-        "fullName": "fujibee/agmsg",
-        "url": "https://github.com/fujibee/agmsg",
-        "description": "Cross-vendor messaging for CLI AI coding agents — let Claude Code, Codex, Gemini & Copilot talk to each other in one team. Bash + SQLite, no daemon, no framework.",
-        "businessSummary": "适合程序员提升开发、测试、部署、代码质量或工程协作效率。",
-        "categoryIds": [
-          "developer",
-          "ai"
-        ],
-        "language": "Shell",
-        "stars": 1630,
-        "periodStars": 2,
-        "updatedAt": "2026-12-19",
-        "topics": [
-          "agent-communication",
-          "agent-teams",
-          "agentic",
-          "ai-agents",
-          "bash",
-          "claude-code",
-          "cli",
-          "codex",
-          "copilot",
-          "developer-tools",
-          "gemini-cli",
-          "inter-agent",
-          "multi-agent",
-          "sqlite"
-        ]
-      },
-      {
         "rank": 24,
-        "fullName": "tgoai/tgo",
-        "url": "https://github.com/tgoai/tgo",
-        "description": "Open-source AI Agent Customer Service Platform. Build AI agent teams with LLM orchestration, RAG knowledge base, multi-channel support, and human collaboration.",
-        "businessSummary": "适合运营管理团队做流程自动化、项目协作、客服、知识库或监控告警。",
+        "fullName": "Cloeille/picsou-finance",
+        "url": "https://github.com/Cloeille/picsou-finance",
+        "description": "Self-hosted personal finance dashboard Track bank accounts, brokerage, crypto, and net worth — all in one place.",
+        "businessSummary": "适合财务金融场景里的账单、支付、风控、投资组合或经营数据分析。",
         "categoryIds": [
-          "ops",
+          "finance",
           "ai",
-          "design"
+          "ops"
         ],
-        "language": "TypeScript",
-        "stars": 694,
+        "language": "Rust",
+        "stars": 934,
         "periodStars": 2,
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-19",
         "topics": [
-          "ai-agent",
-          "artificial-intelligence",
-          "chatbot",
-          "customer-service",
-          "customer-support",
-          "llm",
-          "rag"
+          "bank",
+          "budget",
+          "finance",
+          "sync"
         ]
       }
     ],
@@ -864,9 +902,9 @@
           "design"
         ],
         "language": "Shell",
-        "stars": 12042,
-        "periodStars": 10613,
-        "updatedAt": "2026-12-19",
+        "stars": 12104,
+        "periodStars": 9978,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "ai-agents",
@@ -903,9 +941,9 @@
           "ops"
         ],
         "language": "JavaScript",
-        "stars": 67114,
-        "periodStars": 5794,
-        "updatedAt": "2026-12-19",
+        "stars": 67290,
+        "periodStars": 5716,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -939,9 +977,9 @@
           "ai"
         ],
         "language": "Python",
-        "stars": 148521,
-        "periodStars": 3479,
-        "updatedAt": "2026-12-19",
+        "stars": 148601,
+        "periodStars": 3495,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agents",
           "llms",
@@ -962,9 +1000,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 163312,
-        "periodStars": 1842,
-        "updatedAt": "2026-12-19",
+        "stars": 163362,
+        "periodStars": 1815,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent",
           "agentic-ai",
@@ -998,9 +1036,9 @@
           "design"
         ],
         "language": "Svelte",
-        "stars": 48048,
-        "periodStars": 1737,
-        "updatedAt": "2026-12-19",
+        "stars": 48067,
+        "periodStars": 1743,
+        "updatedAt": "2026-12-20",
         "topics": [
           "collaboration",
           "downloader",
@@ -1036,9 +1074,9 @@
           "ops"
         ],
         "language": "TypeScript",
-        "stars": 38809,
-        "periodStars": 1195,
-        "updatedAt": "2026-12-19",
+        "stars": 38841,
+        "periodStars": 1190,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-gateway",
           "analytics",
@@ -1073,9 +1111,9 @@
           "developer"
         ],
         "language": "Python",
-        "stars": 150934,
-        "periodStars": 1065,
-        "updatedAt": "2026-12-19",
+        "stars": 150973,
+        "periodStars": 1028,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agents",
           "ai",
@@ -1111,9 +1149,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 29294,
-        "periodStars": 417,
-        "updatedAt": "2026-12-19",
+        "stars": 29299,
+        "periodStars": 395,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agentops",
           "agents",
@@ -1150,9 +1188,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 33214,
-        "periodStars": 362,
-        "updatedAt": "2026-12-19",
+        "stars": 33223,
+        "periodStars": 346,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-coding",
           "claude",
@@ -1178,9 +1216,9 @@
           "design"
         ],
         "language": "TypeScript",
-        "stars": 19834,
-        "periodStars": 306,
-        "updatedAt": "2026-12-19",
+        "stars": 19842,
+        "periodStars": 315,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "colors",
@@ -1206,9 +1244,9 @@
           "marketing"
         ],
         "language": "TypeScript",
-        "stars": 29382,
-        "periodStars": 261,
-        "updatedAt": "2026-12-19",
+        "stars": 29392,
+        "periodStars": 263,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-art",
           "artificial-intelligence",
@@ -1237,9 +1275,9 @@
           "ops"
         ],
         "language": "Rust",
-        "stars": 932,
-        "periodStars": 261,
-        "updatedAt": "2026-12-18",
+        "stars": 934,
+        "periodStars": 263,
+        "updatedAt": "2026-12-19",
         "topics": [
           "bank",
           "budget",
@@ -1258,9 +1296,9 @@
           "ai"
         ],
         "language": "TypeScript",
-        "stars": 11681,
-        "periodStars": 224,
-        "updatedAt": "2026-12-19",
+        "stars": 11690,
+        "periodStars": 232,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "base-ui",
@@ -1285,9 +1323,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 27269,
-        "periodStars": 219,
-        "updatedAt": "2026-12-19",
+        "stars": 27281,
+        "periodStars": 222,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent-framework",
           "agentic-ai",
@@ -1322,8 +1360,8 @@
           "ai"
         ],
         "language": "Python",
-        "stars": 3004,
-        "periodStars": 192,
+        "stars": 3009,
+        "periodStars": 195,
         "updatedAt": "2026-12-19",
         "topics": [
           "adk",
@@ -1363,8 +1401,8 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 4788,
-        "periodStars": 139,
+        "stars": 4791,
+        "periodStars": 140,
         "updatedAt": "2026-12-19",
         "topics": [
           "audit",
@@ -1401,9 +1439,9 @@
           "pr"
         ],
         "language": "JavaScript",
-        "stars": 24720,
-        "periodStars": 130,
-        "updatedAt": "2026-12-19",
+        "stars": 24727,
+        "periodStars": 134,
+        "updatedAt": "2026-12-20",
         "topics": [
           "analysis",
           "analyzer",
@@ -1439,8 +1477,8 @@
         ],
         "language": "Python",
         "stars": 18852,
-        "periodStars": 84,
-        "updatedAt": "2026-12-18",
+        "periodStars": 83,
+        "updatedAt": "2026-12-20",
         "topics": [
           "asr",
           "deeplearning",
@@ -1494,8 +1532,8 @@
           "developer"
         ],
         "language": "Python",
-        "stars": 1920,
-        "periodStars": 71,
+        "stars": 1921,
+        "periodStars": 70,
         "updatedAt": "2026-12-19",
         "topics": []
       },
@@ -1513,9 +1551,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 1038,
+        "stars": 1041,
         "periodStars": 65,
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-20",
         "topics": [
           "aeo",
           "agent-skills",
@@ -1551,7 +1589,7 @@
         ],
         "language": "Unknown",
         "stars": 2542,
-        "periodStars": 64,
+        "periodStars": 62,
         "updatedAt": "2026-12-18",
         "topics": [
           "agent-skills",
@@ -1576,9 +1614,9 @@
           "developer"
         ],
         "language": "Go",
-        "stars": 9811,
-        "periodStars": 59,
-        "updatedAt": "2026-12-18",
+        "stars": 9813,
+        "periodStars": 60,
+        "updatedAt": "2026-12-20",
         "topics": [
           "bitbucket",
           "ci",
@@ -1607,8 +1645,8 @@
         ],
         "language": "Unknown",
         "stars": 2167,
-        "periodStars": 57,
-        "updatedAt": "2026-12-18",
+        "periodStars": 56,
+        "updatedAt": "2026-12-20",
         "topics": [
           "a-soul",
           "acfun",
@@ -1635,9 +1673,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 163312,
-        "periodStars": 163312,
-        "updatedAt": "2026-12-19",
+        "stars": 163362,
+        "periodStars": 163362,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent",
           "agentic-ai",
@@ -1671,9 +1709,9 @@
           "developer"
         ],
         "language": "Python",
-        "stars": 150934,
-        "periodStars": 150934,
-        "updatedAt": "2026-12-19",
+        "stars": 150973,
+        "periodStars": 150973,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agents",
           "ai",
@@ -1707,9 +1745,9 @@
           "ai"
         ],
         "language": "Python",
-        "stars": 148521,
-        "periodStars": 148521,
-        "updatedAt": "2026-12-19",
+        "stars": 148601,
+        "periodStars": 148601,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agents",
           "llms",
@@ -1727,9 +1765,9 @@
           "ai"
         ],
         "language": "Python",
-        "stars": 90200,
-        "periodStars": 90200,
-        "updatedAt": "2026-12-19",
+        "stars": 90237,
+        "periodStars": 90237,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent",
           "llm",
@@ -1750,9 +1788,9 @@
           "ops"
         ],
         "language": "JavaScript",
-        "stars": 67114,
-        "periodStars": 67114,
-        "updatedAt": "2026-12-19",
+        "stars": 67290,
+        "periodStars": 67290,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -1788,9 +1826,9 @@
           "design"
         ],
         "language": "TypeScript",
-        "stars": 48366,
-        "periodStars": 48366,
-        "updatedAt": "2026-12-19",
+        "stars": 48395,
+        "periodStars": 48395,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agentic-ai",
           "ai",
@@ -1825,9 +1863,9 @@
           "design"
         ],
         "language": "Svelte",
-        "stars": 48048,
-        "periodStars": 48048,
-        "updatedAt": "2026-12-19",
+        "stars": 48067,
+        "periodStars": 48067,
+        "updatedAt": "2026-12-20",
         "topics": [
           "collaboration",
           "downloader",
@@ -1863,9 +1901,9 @@
           "ops"
         ],
         "language": "TypeScript",
-        "stars": 38809,
-        "periodStars": 38809,
-        "updatedAt": "2026-12-19",
+        "stars": 38841,
+        "periodStars": 38841,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-gateway",
           "analytics",
@@ -1902,9 +1940,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 33214,
-        "periodStars": 33214,
-        "updatedAt": "2026-12-19",
+        "stars": 33223,
+        "periodStars": 33223,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-coding",
           "claude",
@@ -1933,9 +1971,9 @@
           "marketing"
         ],
         "language": "TypeScript",
-        "stars": 29382,
-        "periodStars": 29382,
-        "updatedAt": "2026-12-19",
+        "stars": 29392,
+        "periodStars": 29392,
+        "updatedAt": "2026-12-20",
         "topics": [
           "ai-art",
           "artificial-intelligence",
@@ -1998,9 +2036,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 29294,
-        "periodStars": 29294,
-        "updatedAt": "2026-12-19",
+        "stars": 29299,
+        "periodStars": 29299,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agentops",
           "agents",
@@ -2037,9 +2075,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 27269,
-        "periodStars": 27269,
-        "updatedAt": "2026-12-19",
+        "stars": 27281,
+        "periodStars": 27281,
+        "updatedAt": "2026-12-20",
         "topics": [
           "agent-framework",
           "agentic-ai",
@@ -2075,9 +2113,9 @@
           "pr"
         ],
         "language": "JavaScript",
-        "stars": 24720,
-        "periodStars": 24720,
-        "updatedAt": "2026-12-19",
+        "stars": 24727,
+        "periodStars": 24727,
+        "updatedAt": "2026-12-20",
         "topics": [
           "analysis",
           "analyzer",
@@ -2141,9 +2179,9 @@
           "design"
         ],
         "language": "Python",
-        "stars": 21979,
-        "periodStars": 21979,
-        "updatedAt": "2026-12-19",
+        "stars": 21999,
+        "periodStars": 21999,
+        "updatedAt": "2026-12-20",
         "topics": [
           "crawler",
           "data-collection",
@@ -2176,9 +2214,9 @@
           "design"
         ],
         "language": "TypeScript",
-        "stars": 19834,
-        "periodStars": 19834,
-        "updatedAt": "2026-12-19",
+        "stars": 19842,
+        "periodStars": 19842,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "colors",
@@ -2205,7 +2243,7 @@
         "language": "Python",
         "stars": 18852,
         "periodStars": 18852,
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-20",
         "topics": [
           "asr",
           "deeplearning",
@@ -2232,9 +2270,9 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 16196,
-        "periodStars": 16196,
-        "updatedAt": "2026-12-18",
+        "stars": 16197,
+        "periodStars": 16197,
+        "updatedAt": "2026-12-19",
         "topics": [
           "agentic-ai",
           "agentic-ai-development",
@@ -2262,8 +2300,8 @@
           "ops"
         ],
         "language": "Python",
-        "stars": 12727,
-        "periodStars": 12727,
+        "stars": 12735,
+        "periodStars": 12735,
         "updatedAt": "2026-12-19",
         "topics": [
           "agents",
@@ -2297,9 +2335,9 @@
           "design"
         ],
         "language": "Shell",
-        "stars": 12042,
-        "periodStars": 12042,
-        "updatedAt": "2026-12-19",
+        "stars": 12104,
+        "periodStars": 12104,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "ai-agents",
@@ -2334,9 +2372,9 @@
           "ai"
         ],
         "language": "TypeScript",
-        "stars": 11681,
-        "periodStars": 11681,
-        "updatedAt": "2026-12-19",
+        "stars": 11690,
+        "periodStars": 11690,
+        "updatedAt": "2026-12-20",
         "topics": [
           "accessibility",
           "base-ui",
@@ -2382,9 +2420,9 @@
           "developer"
         ],
         "language": "Go",
-        "stars": 9811,
-        "periodStars": 9811,
-        "updatedAt": "2026-12-18",
+        "stars": 9813,
+        "periodStars": 9813,
+        "updatedAt": "2026-12-20",
         "topics": [
           "bitbucket",
           "ci",
